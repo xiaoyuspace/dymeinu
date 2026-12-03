@@ -10,7 +10,7 @@
 2. 在本项目根目录打开 PowerShell，关联远程地址并推送：
 
 ```powershell
-git remote add origin https://github.com/<你的GitHub用户名>/<你的私有仓库名>.git
+git remote add origin https://github.com/xiaoyuspace/dymeinu.git
 git push -u origin main
 ```
 
@@ -18,6 +18,10 @@ git push -u origin main
 
 ## 二、第二台新电脑（刚装 Antigravity）一键复刻指南
 
+### 方式 A（最省事）：直接在新电脑运行 `sync_configs/bootstrap_new_pc.ps1`
+将 `bootstrap_new_pc.ps1` 放到新电脑任意位置右键“使用 PowerShell 运行”（或在终端执行），自动完成基础环境检测补装、`git clone`、`setup_machine.ps1` 全套 Skills 与全局规则复刻。
+
+### 方式 B（手动命令行）
 ### 第 1 步：确认基础环境（若未安装可执行下面一行）
 ```powershell
 winget install Python.Python.3.11 OpenJS.NodeJS.LTS Git.Git Gyan.FFmpeg
@@ -26,8 +30,8 @@ winget install Python.Python.3.11 OpenJS.NodeJS.LTS Git.Git Gyan.FFmpeg
 
 ### 第 2 步：克隆你的私有仓库并执行一键复刻脚本
 ```powershell
-git clone https://github.com/<你的GitHub用户名>/<你的私有仓库名>.git douyin-ai-dance
-cd douyin-ai-dance
+git clone https://github.com/xiaoyuspace/dymeinu.git dymeinu
+cd dymeinu
 powershell -ExecutionPolicy Bypass -File .\setup_machine.ps1
 ```
 
