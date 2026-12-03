@@ -1,0 +1,48 @@
+{
+  "character_id": "LUNA_DARK_SWEET",
+  "sync_policy": "开工前 git pull，收工前 git push；抖音与视频号自动定时发布仅固定在单台主力机开启，避免 Cookie 异地互踢。",
+  "bgm_policy": "禁止使用代码合成电子音轨；优先使用用户放进 assets/bgm/ 的精选真实 MP3，或在发布抖音/视频号时直接套用平台热门正版原声。",
+  "runs": [
+    {
+      "run_id": "20261203_ep01_dark_sweet",
+      "outfit_id": "outfit_01_dark_sweet",
+      "status": "qa_passed_bgm_pending",
+      "muse_thread_url": "https://muse.ai/thread/9e02465d-7f2c-4a7c-b7b7-4aaac249685b",
+      "notes": "9秒第1段已生成并通过视觉与合规质检（锁脸与泪痣优秀）；用户反馈预览合成BGM不合口味，待换真实热门曲或续拍第2段。",
+      "published_douyin": false,
+      "published_tencent": false
+    },
+    {
+      "run_id": "planned_ep02_neo_chinese_qipao",
+      "outfit_id": "outfit_02_neo_chinese_qipao",
+      "status": "planned",
+      "notes": "视频号爆量王牌：新中式暗夜旗袍风 + 东方律动舞",
+      "published_douyin": false,
+      "published_tencent": false
+    },
+    {
+      "run_id": "planned_ep03_denim_spicy",
+      "outfit_id": "outfit_03_denim_spicy",
+      "status": "planned",
+      "notes": "大众泛流量安全垫：纯欲牛仔辣妹风 + 现代舞室甜辣舞",
+      "published_douyin": false,
+      "published_tencent": false
+    },
+    {
+      "run_id": "planned_ep04_velvet_heiress",
+      "outfit_id": "outfit_04_velvet_heiress",
+      "status": "planned",
+      "notes": "强魅魔人设记忆点：暗夜千金酒红丝绒礼服 + 高空夜景慢爵士",
+      "published_douyin": false,
+      "published_tencent": false
+    },
+    {
+      "run_id": "planned_ep05_office_siren",
+      "outfit_id": "outfit_05_office_siren",
+      "status": "planned",
+      "notes": "高停留视觉反差：白衬衫黑领带金丝眼镜 + 御姐卡点舞",
+      "published_douyin": false,
+      "published_tencent": false
+    }
+  ]
+}

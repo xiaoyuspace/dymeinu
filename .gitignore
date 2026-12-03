@@ -1,0 +1,38 @@
+# 敏感凭据与本地 Python 环境（严禁入库）
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# 第三方克隆仓库（由 setup_machine.ps1 在每台电脑自动拉取安装，避免嵌套 .git 冲突与体积膨胀）
+tools/
+
+# 外部开源 Skills 副本（由 setup_machine.ps1 自动从 tools/ 同步安装；定制 Skill meta-muse-producer 保留在 Git 中）
+.agents/skills/douyin-upload/
+.agents/skills/tencent-upload/
+.agents/skills/social-auto-upload/
+.agents/skills/muse-video-prompt-skill/
+.agents/skills/muse-video-skill/
+.agents/skills/ffmpeg-skill/
+.agents/skills/duyi-douyin-video-breakdown/
+
+# 音视频大文件与临时产物（视频与真实音频走本地/网盘，不撑爆 GitHub 仓库）
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.flac
+*.m4a
+output/raw/
+output/final/
+output/logs/
+output/runs/*/03_raw_clips/
+output/runs/*/04_cover*.jpg
+output/runs/*/05_qa_contact_sheet.jpg
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+*.json.bak
