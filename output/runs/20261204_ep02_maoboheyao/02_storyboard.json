@@ -1,0 +1,44 @@
+{
+  "run_id": "20261204_ep02_maoboheyao",
+  "reference_video": "output/downloads/douyin_maoboheyao_7715104589637629540.mp4",
+  "reference_bgm": "assets/bgm/maoboheyao_bgm.mp3",
+  "character_id": "LUNA_DARK_SWEET",
+  "outfit_id": "outfit_01_dark_sweet",
+  "reference_image_local": "assets/outfits/outfit_01_dark_sweet.jpg",
+  "reference_image_ascii_name": "ep02_maoboheyao_outfit01.jpg",
+  "target_aspect_ratio": "9:16",
+  "target_duration_sec": 10,
+  "breakdown_summary": {
+    "camera": "全程固定稳定七分身（大腿中下至头顶）正面居中机位，无切镜无剧烈推拉",
+    "hook_0_2s": "背对镜头轻抚微卷长发展示背影腰臀线，随后180度干脆转身甩发直视镜头释放魅魔甜笑",
+    "chorus_2_10s": "全程高频左右摆胯带动百褶裙摇曳：胸前猫爪收拳 -> 双臂外展摊手摇摆 -> 右手指尖轻点嘴角抛媚眼 -> 双手举至耳侧招猫律动 -> 胸前指尖轻碰魅惑定格"
+  },
+  "prompt_en": "[10s / 9:16 vertical portrait] Hyper-realistic dark-sweet succubus-vibe viral dance ('Catnip Shake / 猫薄荷摇' choreography) in a luxury dark floor-to-ceiling window studio.\nSubject: Strictly keep the exact 22-year-old East Asian stunning woman from the uploaded reference image with cool porcelain fair skin, delicate V-shaped face, slightly upturned fox-like alluring eyes with a captivating sultry gaze, a tiny signature beauty mark directly beneath her left eye, naturally full rosy lips with an effortless alluring smirk, glossy midnight-black long softly wavy hair, nine-head slender proportions with a tiny waist, wearing the exact black halter cross-strap off-shoulder knit crop top, dark grey plaid pleated mini skirt, thin silver metal waist chain, and matte sheer black stockings.\nScene & Lighting: Luxury dark floor-to-ceiling window studio with blurred night city bokeh outside, purple-pink left rim light and cool-white right rim light sculpting her hair and curves, clean soft key light keeping her face and under-eye beauty mark crisp.\nTimed Choreography Beats (10 seconds continuous single shot):\n  0.0-1.2s: Starts facing away from the camera showing her slender back silhouette and glossy wavy black hair, both hands lightly lifting her hair near her shoulders, hips gently swaying.\n  1.2-2.2s: Snaps into a smooth, charismatic 180-degree spin to face the camera directly, long wavy black hair whipping dramatically through the air, curling both hands into cute playful cat-paw fists near her chest while locking her fox eyes onto the camera with a sultry, teasing succubus smile.\n  2.2-4.8s: Energetic rhythmic side-to-side hip sway making the plaid pleated mini skirt swing cleanly on beat; arms roll smoothly in front of her torso then open outward at waist height with open palms (playful shrug-sway) while tilting her head teasingly.\n  4.8-6.8s: Raises her right fingertips lightly to brush near her lower lip with a dizzy, intoxicating catnip-like alluring wink/smile, then snaps both hands back into playful cat-paw fists near her shoulders while continuing the rhythmic hip sway.\n  6.8-10.0s: Raises both open hands beside her ears in a cute hypnotic cat-beckoning bounce, swings her arms smoothly across her chest to touch fingertips together at center with a crisp final hip pop, holding a captivating alluring smile directly at the camera.\nCamera: Locked-off tripod medium-full shot (mid-thigh to above head, centered in 9:16 frame), completely steady, zero shaky handheld motion, zero cuts, zero zoom-in that crops her head or skirt.\nAudio: Subtle crisp room ambiance and soft rhythmic movement (no dialogue; external real BGM will be mixed in post).\nConstraints: Strictly preserve exact face, left under-eye beauty mark, and exact outfit from the reference image throughout all 10 seconds; natural 5-finger hands with zero extra fingers or distortion; natural hair and pleated skirt physics; no limb clipping, no background window warping or flickering, no plastic airbrushed skin, no watermarks or subtitles.",
+  "publish_profiles": {
+    "douyin": {
+      "account": "luna_dy",
+      "title": "暗夜版猫薄荷摇来交作业了🐱🖤 这记转身甩发顶得住吗",
+      "desc": "暗黑甜酷风挑战 #猫薄荷摇 ，哪一秒被眼神勾住了？下期想看旗袍还是职场反差评论区点单👇",
+      "tags": [
+        "猫薄荷摇",
+        "女团舞",
+        "暗黑甜酷",
+        "氛围感美女",
+        "AI生成"
+      ]
+    },
+    "tencent": {
+      "account": "luna_wx",
+      "short_title": "暗夜猫薄荷摇",
+      "title": "暗调紫粉光影下的猫薄荷摇，一秒转身直接踩在心尖上🖤",
+      "desc": "甜酷魅惑版猫薄荷摇来交作业，喜欢这种高级氛围感记得点赞收藏转发✨",
+      "tags": [
+        "猫薄荷摇",
+        "舞蹈",
+        "氛围感",
+        "穿搭",
+        "AI创作"
+      ]
+    }
+  }
+}
