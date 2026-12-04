@@ -29,6 +29,7 @@ tools/
 output/raw/
 output/final/
 output/logs/
+output/downloads/
 output/runs/*/03_raw_clips/
 output/runs/*/04_cover*.jpg
 output/runs/*/05_qa_contact_sheet.jpg
