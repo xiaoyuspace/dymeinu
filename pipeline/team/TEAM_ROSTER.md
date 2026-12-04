@@ -8,7 +8,9 @@
 
 ### 1. 趋势与舞种雷达（`trend-scout`）
 - **定位**：负责热点捕捉与对标爆款拆解，确保每天产出的舞种、卡点节奏与 BGM 处于上升期。
-- **使用 Skill**：`.agents/skills/duyi-douyin-video-breakdown/SKILL.md`
+- **使用 Skill**：
+  - `.agents/skills/duyi-douyin-video-breakdown/SKILL.md`
+  - `.agents/skills/video-downloader/SKILL.md`（支持抖音、快手、小红书、B站、TikTok、YouTube 等 9+ 平台链接无水印视频下载与真实 BGM 音频抽取；Windows 下通过 Git 自带 `bash.exe` 调用）
 - **标准任务**：
   - 接收用户提供的对标抖音爆款链接，或检索当周抖音/视频号热门舞蹈标签。
   - 提炼：开篇 3 秒钩子（如“回眸魅魔微笑 / 扶镜慢切高燃卡点”）、动作节拍结构（0–10s 起势副歌 + 10–18s 高潮卡点）、推荐 BGM 与双平台话题词。

@@ -32,7 +32,7 @@
 
 | 编号 | 角色代号 | 职责边界 | 绑定 Skills | 输入 → 输出 |
 | :--- | :--- | :--- | :--- | :--- |
-| 01 | `trend-scout` 趋势雷达 | 拆解抖音/视频号最新爆款舞种、卡点节奏与 BGM | `duyi-douyin-video-breakdown` | 对标链接/热点 → `01_daily_brief.json` |
+| 01 | `trend-scout` 趋势雷达 | 拆解抖音/视频号最新爆款舞种、卡点节奏与 BGM，并通过链接提取无水印对标视频与真实 BGM | `duyi-douyin-video-breakdown`, `video-downloader` | 对标链接/热点 → `01_daily_brief.json` + 对标视频/BGM |
 | 02 | `creative-director` 视觉导演 | 从 5 大百搭穿搭库选款，编写符合 Muse 六段式规范的分镜与动作节拍 | `muse-video-prompt-skill`, `muse-video-skill` | `01_daily_brief.json` + `character_bible.md` → `02_storyboard.json` |
 | 03 | `muse-producer` Muse 制片 | 驱动 Meta Muse（网页自动化或 UseAPI）完成参考图 staging、多段视频生成与素材下载 | `meta-muse-producer` | `02_storyboard.json` + 穿搭参考图 → `03_raw_clips/*.mp4` |
 | 04 | `ffmpeg-editor` 后期剪辑 | 去瑕疵裁剪、多段丝滑拼接、9:16 1080×1920 规范化、热门 BGM 卡点混音与 -14 LUFS 响度标准化、最佳封面抽帧 | `ffmpeg-skill` | `03_raw_clips/*.mp4` + `assets/bgm/` → `04_final.mp4` + `04_cover.jpg` |

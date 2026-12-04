@@ -15,6 +15,7 @@ tools/
 .agents/skills/muse-video-skill/
 .agents/skills/ffmpeg-skill/
 .agents/skills/duyi-douyin-video-breakdown/
+.agents/skills/video-downloader/
 
 # 音视频大文件与临时产物（视频与真实音频走本地/网盘，不撑爆 GitHub 仓库）
 *.mp4

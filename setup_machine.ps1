@@ -65,7 +65,8 @@ $repos = @(
     @{ Name = "muse-video-prompt-skill";     Url = "https://github.com/masonmosen/muse-video-prompt-skill.git" },
     @{ Name = "muse-video-skill";            Url = "https://github.com/LuoJiangYong/muse-video-skill.git" },
     @{ Name = "ffmpeg-skill";                Url = "https://github.com/kajisho5/ffmpeg-skill.git" },
-    @{ Name = "duyi-douyin-video-breakdown"; Url = "https://github.com/duyi2076/duyi-douyin-video-breakdown.git" }
+    @{ Name = "duyi-douyin-video-breakdown"; Url = "https://github.com/duyi2076/duyi-douyin-video-breakdown.git" },
+    @{ Name = "video-downloader";            Url = "https://github.com/zyipeng/video-downloader.git" }
 )
 
 foreach ($repo in $repos) {
@@ -86,7 +87,8 @@ $skillMappings = @(
     @{ Src = "tools\muse-video-prompt-skill";                      Dst = ".agents\skills\muse-video-prompt-skill" },
     @{ Src = "tools\muse-video-skill";                             Dst = ".agents\skills\muse-video-skill" },
     @{ Src = "tools\ffmpeg-skill";                                 Dst = ".agents\skills\ffmpeg-skill" },
-    @{ Src = "tools\duyi-douyin-video-breakdown";                  Dst = ".agents\skills\duyi-douyin-video-breakdown" }
+    @{ Src = "tools\duyi-douyin-video-breakdown";                  Dst = ".agents\skills\duyi-douyin-video-breakdown" },
+    @{ Src = "tools\video-downloader";                             Dst = ".agents\skills\video-downloader" }
 )
 
 foreach ($m in $skillMappings) {
@@ -137,10 +139,11 @@ if (-not (Test-Path ".venv\Scripts\python.exe")) {
     python -m venv .venv
 }
 if (-not $SkipPipInstall) {
-    & .\.venv\Scripts\python.exe -m pip install -e tools/social-auto-upload
-    Write-Host "  校验 sau CLI:" -ForegroundColor Cyan
+    & .\.venv\Scripts\python.exe -m pip install -e tools/social-auto-upload yt-dlp
+    Write-Host "  校验 sau 与 yt-dlp CLI:" -ForegroundColor Cyan
     & .\.venv\Scripts\sau.exe douyin --help | Select-Object -First 3
     & .\.venv\Scripts\sau.exe tencent --help | Select-Object -First 3
+    & .\.venv\Scripts\yt-dlp.exe --version
 }
 
 Write-Host "`n==================================================" -ForegroundColor Green
