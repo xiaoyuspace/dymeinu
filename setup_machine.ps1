@@ -91,13 +91,21 @@ $skillMappings = @(
     @{ Src = "tools\video-downloader";                             Dst = ".agents\skills\video-downloader" }
 )
 
+$globalSkillsDir = Join-Path $env:USERPROFILE ".gemini\config\skills"
+New-Item -ItemType Directory -Force -Path $globalSkillsDir | Out-Null
+
 foreach ($m in $skillMappings) {
     if (Test-Path $m.Src) {
         if (Test-Path $m.Dst) { Remove-Item -Recurse -Force $m.Dst }
         Copy-Item -Recurse -Force $m.Src $m.Dst
         $innerGit = Join-Path $m.Dst ".git"
         if (Test-Path $innerGit) { Remove-Item -Recurse -Force $innerGit }
-        Write-Host "  已安装 Skill: $($m.Dst)" -ForegroundColor Green
+        # 同步部署至全局 ~/.gemini/config/skills/，后续新建类似项目无需重复下载
+        $skillName = Split-Path -Leaf $m.Dst
+        $globalDst = Join-Path $globalSkillsDir $skillName
+        if (Test-Path $globalDst) { Remove-Item -Recurse -Force $globalDst }
+        Copy-Item -Recurse -Force $m.Dst $globalDst
+        Write-Host "  已安装 Skill (项目 + 全局): $skillName" -ForegroundColor Green
     }
 }
 
